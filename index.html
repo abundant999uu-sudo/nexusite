@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://t.me">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>nexus — Roblox FTAP</title>
+<link rel="icon" type="image/webp" href="images/nexus.webp">
+<link rel="stylesheet" href="css/app.6b3497fde6.css">
+<style>
+.s-visual.c-slide-visual-loader{width:min(100%,560px);height:auto;aspect-ratio:688/596;justify-self:end;margin:-14px 0;border-radius:12px;border:1px solid #ffffff29;box-shadow:0 30px 76px #000000ad;background:#0b0c10}
+.c-slide .s-visual.c-slide-visual-loader>img{display:block;width:100%;height:100%;object-fit:contain}
+.r01-w-ftap-right{right:.28%;top:8.63%;width:38.47%;aspect-ratio:15/11;z-index:5;background:#14161c;box-shadow:0 36px 84px #0e121e3d,0 4px 16px #0000001a;border:1px solid #ffffff2e}.r01-w-ftap-right>img{object-fit:cover;object-position:center 22%}.ftap-gallery-card{grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr)}
+@media (min-width:900px){.footer-grid{grid-template-columns:1.75fr 1fr 1fr}}
+.checkout-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(4,6,12,.66);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.checkout-modal.open{display:flex}
+.checkout-box{position:relative;width:min(100%,460px);background:linear-gradient(160deg,rgba(26,31,44,.97),rgba(12,15,23,.99));border:1px solid #ffffff24;border-radius:26px;box-shadow:0 40px 110px #000000c7;padding:30px 28px 26px;color:#f5f6fa;text-align:left;animation:checkoutIn .28s cubic-bezier(.2,.8,.2,1)}
+@keyframes checkoutIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.checkout-close{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:50%;border:1px solid #ffffff1f;background:#ffffff0f;color:#cfd5e2;font-size:15px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}
+.checkout-close:hover{background:#ffffff1f;color:#fff}
+.checkout-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(42,171,238,.16);border:1px solid rgba(42,171,238,.35);color:#8fd8ff;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.checkout-box h3{margin:16px 0 8px;font-size:25px;letter-spacing:-.02em;line-height:1.15;color:#fff}
+.checkout-box p{margin:0 0 20px;color:#a7b0c2;font-size:14px;line-height:1.55}
+.checkout-plan{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 16px;border-radius:14px;background:#ffffff0a;border:1px solid #ffffff12;font-size:14px;margin-bottom:18px;color:#cfd5e2}
+.checkout-plan strong{color:#fff}
+.checkout-actions{display:flex;flex-direction:column;gap:10px}
+.checkout-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:15px 18px;border-radius:15px;font-weight:800;font-size:15px;color:#fff;text-decoration:none;background:linear-gradient(135deg,#2aabee,#229ed9);box-shadow:0 14px 34px rgba(42,171,238,.36);transition:transform .2s,filter .2s}
+.checkout-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.checkout-cancel{width:100%;padding:13px 18px;border-radius:15px;border:1px solid #ffffff16;background:#ffffff0a;color:#cfd5e2;font:inherit;font-weight:600;font-size:14px;cursor:pointer;transition:.2s}
+.checkout-cancel:hover{background:#ffffff16;color:#fff}
+.checkout-hint{margin:16px 0 0!important;text-align:center;font-size:12px!important;color:#7f889b!important}
+.ftap-photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ftap-photo-grid img{width:100%;height:100%;object-fit:cover;display:block;border-radius:16px;border:1px solid #ffffff24;box-shadow:0 18px 40px #00000066;min-height:0}
+.ftap-photo-grid img:first-child{grid-column:1/-1;aspect-ratio:16/8;max-height:260px}
+.ftap-photo-grid img:nth-child(2),.ftap-photo-grid img:nth-child(3){aspect-ratio:4/3}
+@media (max-width:860px){.ftap-gallery-card{grid-template-columns:minmax(0,1fr)}.ftap-photo-grid img:first-child{max-height:none}.c-slide .s-visual.c-slide-visual-loader{justify-self:center;margin:0}}
+</style>
+</head>
+<body>
+<header class="floating-pills-wrap visible" id="floatingPillsWrap">
+<div class="floating-nav-group" id="floatingPills">
+<nav class="glass-pill glass-nav" aria-label="Primary navigation">
+<a class="fp-brand" href="#overview" data-scroll-to="overview"><img src="images/nexus.webp" alt="nexus"><span>nexus</span></a>
+<div class="fp-track" id="fpTrack">
+<div class="fp-thumb" id="fpThumb"></div>
+<button type="button" class="fp-item" data-target="cs2">ftap</button>
+<button type="button" class="fp-item" data-target="pricing" data-i18n="nav.pricing">pricing</button>
+</div>
+</nav>
+<div class="glass-pill glass-utils">
+<button type="button" class="fp-bare-btn fp-theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">
+<svg class="ico-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+<svg class="ico-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+</button>
+<button type="button" class="fp-bare-btn fp-lang-txt" id="langBtn" aria-label="Switch language">
+<span class="lang-window" aria-hidden="true"><span class="lang-reel"><span>en</span><span>ru</span><span>zh</span></span></span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<section class="hero-section r01-hero" id="overview">
+<div class="r01-head">
+<h1 class="r01-h1 r01-h1-brand apple-stagger" id="heroBrandTitle" style="--d: 0.05s" aria-label="nexus">
+<span class="hero-brand-word">nexus</span>
+<span class="hero-kao-wrap" id="heroKaoWrap" aria-hidden="true"></span>
+</h1>
+<p class="r01-sub apple-stagger" style="--d: 0.2s" data-i18n="hero.sub">great movement, clean design, and reliable undetected play. what else could you ask for?</p>
+<div class="r01-links apple-stagger" style="--d: 0.35s">
+<a href="#pricing" data-scroll-to="pricing" class="r01-link" data-i18n="hero.cta1">View pricing ›</a>
+<a href="https://t.me/hermeausmore" target="_blank" rel="noopener noreferrer" class="r01-link" data-i18n="hero.cta2">Join Telegram ›</a>
+</div>
+</div>
+<div class="r01-stage">
+<div class="r01-win r01-w-dl hero-card-enter" data-scroll-to="cs2" style="--sx: 0px; --sy: -28px" role="button" tabindex="0" aria-label="Screenshot of the Roblox FTAP place">
+<img src="images/ftap_place_3.png" alt="Fling Things and People promotional art">
+</div>
+<div class="r01-win r01-w-cs2 hero-card-enter" data-scroll-to="cs2" style="--sx: -56px; --sy: 18px" role="button" tabindex="0" aria-label="Screenshot of the Roblox FTAP place">
+<img src="images/ftap_place_2.webp" alt="Roblox FTAP place screenshot with red building">
+</div>
+<div class="r01-win r01-w-ftap-right hero-card-enter" data-scroll-to="cs2" style="--sx: 56px; --sy: 18px" role="button" tabindex="0" aria-label="Screenshot of the Roblox FTAP place">
+<img src="images/ftap_place_1.webp" alt="Roblox FTAP place screenshot with house">
+</div>
+<div class="r01-mascot-pos">
+<div class="r01-mascot-glow" aria-hidden="true"></div>
+<div class="r01-mascot-enter"><img class="r01-mascot-img" src="images/mascot_lounging.png" alt="nexus angel mascot lounging on pillow"></div>
+</div>
+</div>
+</section>
+
+<section class="highlights-section" id="highlights">
+<div class="container">
+<div class="sec-header" data-reveal="">
+<div>
+<div class="sec-eyebrow" data-i18n="hl.ey">Highlights</div>
+<h2 class="sec-title"><span data-i18n="hl.t1">Explore what’s new</span><span class="soft" data-i18n="hl.t2"> across nexus.</span></h2>
+</div>
+</div>
+</div>
+<div class="carousel-viewport" data-reveal="scale" style="--d: 80ms">
+<div class="carousel-track" id="carouselTrack">
+<div class="c-slide active">
+<img class="s-bg" src="images/ftap_place_2.webp" alt="" aria-hidden="true">
+<div class="c-slide-inner">
+<div>
+<h3 data-i18n="s2.t">Built for Fling Things and People.</h3>
+<p data-i18n="s2.p">The Nexus loader for FTAP: check stats, load scripts, rejoin, and hop servers without leaving the game.</p>
+</div>
+<div class="s-visual c-slide-visual-loader"><img src="images/ftap_loader.jpg" alt="Nexus loader showing Fling Things and People"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="carousel-controls">
+<div class="c-dots-pill" role="tablist" aria-label="Highlights slides">
+<button type="button" class="c-dot active" aria-label="Slide 1"><span class="fill"></span></button>
+</div>
+<button type="button" class="c-play-btn" id="cPlayBtn" aria-label="Pause or play carousel"></button>
+</div>
+</section>
+
+<section class="cs2-section" id="cs2">
+<div class="container">
+<div class="section-head" data-reveal="">
+<div class="sec-eyebrow" data-i18n="cs2.ey">Roblox FTAP</div>
+<h2 class="sec-title"><span data-i18n="cs2.t1">Made for FTAP.</span><span class="soft" data-i18n="cs2.t2"> Fast, clean, and reliable.</span></h2>
+</div>
+<div class="cs2-bento cs2-bento-full">
+<div class="b-card dark studio-wide ftap-gallery-card" data-reveal="scale" style="--d: 100ms">
+<div>
+<div class="bk" data-i18n="st.ey">FTAP places</div>
+<h3 data-i18n="st.t">Made for every FTAP place.</h3>
+<p class="bp" data-i18n="st.p">Real screenshots of Fling Things and People places. Movement is tuned for FTAP maps, so every jump, edge bug, and surf feels right.</p>
+</div>
+<div class="ftap-photo-grid">
+<img src="images/ftap_place_3.png" alt="Fling Things and People promotional art">
+<img src="images/ftap_place_2.webp" alt="FTAP place screenshot with red building">
+<img src="images/ftap_place_1.webp" alt="FTAP place screenshot with house">
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="pricing-section" id="pricing">
+<div class="container">
+<div class="section-head" data-reveal="">
+<div class="sec-eyebrow" data-i18n="pr.ey">Pricing</div>
+<h2 class="sec-title"><span data-i18n="pr.t1">Pick a plan.</span><span class="soft" data-i18n="pr.t2"> Start right away.</span></h2>
+</div>
+<div class="pricing-shell">
+<div class="pricing-card" data-reveal="scale" style="--d: 80ms">
+<div class="p-seg" id="pSeg" role="tablist" aria-label="Choose product">
+<div class="p-seg-thumb" id="pSegThumb"></div>
+<button type="button" class="active" data-plan-prod="cs2">Roblox FTAP</button>
+</div>
+<div class="tier-list-wrap" id="tierListWrap"><div class="tier-list" id="tierList"></div></div>
+<div class="pricing-foot"><a class="btn-blue" id="pricingCtaBtn" href="https://t.me/hermeausmore" target="_blank" rel="noopener noreferrer" data-i18n="pr.cta">Continue to checkout →</a></div>
+</div>
+<div class="pricing-mascot-col" data-reveal="scale" style="--d: 180ms">
+<div data-parallax="-0.08"><img class="shop-mascot" src="images/mascot_shop.png" alt="nexus mascot behind shop counter"></div>
+<p class="shop-caption" data-i18n="shop.cap">Access activates right after payment. Any questions? Contact us in Telegram.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="support-section" id="support">
+<div class="container">
+<div class="support-card" data-reveal="scale">
+<div class="support-copy">
+<div class="sec-eyebrow" data-i18n="sup.ey">Support</div>
+<h2 data-i18n="sup.t">Questions? We’re right here.</h2>
+<p data-i18n="sup.sub">Talk to us in Telegram about payment, access, HWID reset and setup help.</p>
+<div class="support-btns">
+<a class="btn-blue" href="https://t.me/hermeausmore" target="_blank" rel="noopener noreferrer">Telegram</a>
+</div>
+</div>
+<div class="desk-mascot-wrap"><img class="desk-mascot" src="images/mascot_desk.png" alt="nexus support mascot at desk"></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand-col">
+<div>
+<a class="nav-brand" href="#overview" data-scroll-to="overview"><img src="images/nexus.webp" alt="nexus"><span>nexus</span></a>
+<p class="footer-tagline" data-i18n="ft.tag">the best stuff, built by real ones for real ones!</p>
+</div>
+<div class="footer-legal">
+<p class="footer-copy">© 2026 — <span>nexus</span>. <em data-i18n="ft.rights">all rights reserved.</em></p>
+<p class="footer-disclaimer" data-i18n="ft.disclaimer">product is not affiliated with Roblox and is not an official Fling Things and People application.</p>
+</div>
+</div>
+<div>
+<h4 data-i18n="ft.col.products">Products</h4>
+<ul>
+<li><a href="#cs2" data-scroll-to="cs2">roblox ftap</a></li>
+<li><a href="#pricing" data-scroll-to="pricing" data-i18n="ft.link.pricing">pricing</a></li>
+</ul>
+</div>
+<div>
+<h4 data-i18n="ft.col.community">Community</h4>
+<ul>
+<li><a href="https://t.me/hermeausmore" target="_blank" rel="noopener noreferrer" data-i18n="ft.link.tg">telegram</a></li>
+<li><a href="#support" data-scroll-to="support" data-i18n="ft.link.help">help desk</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="footer-wordmark" aria-hidden="true">nexus</div>
+</footer>
+<div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+<div class="checkout-box">
+<button type="button" class="checkout-close" id="checkoutClose" aria-label="Закрыть">✕</button>
+<span class="checkout-badge">Оплата Roblox FTAP</span>
+<h3 id="checkoutTitle">Оплатить в Telegram</h3>
+<p>Оплата проходит через Telegram. Напишите нам, и мы выставим счёт и активируем доступ сразу после оплаты.</p>
+<div class="checkout-plan"><span>Выбранный тариф</span><strong id="checkoutPlan">Roblox FTAP</strong></div>
+<div class="checkout-actions">
+<a class="checkout-btn" href="https://t.me/hermeausmore" target="_blank" rel="noopener noreferrer">Оплатить в Telegram →</a>
+<button type="button" class="checkout-cancel" id="checkoutCancel">Позже</button>
+</div>
+<p class="checkout-hint">Telegram: t.me/hermeausmore</p>
+</div>
+</div>
+<script src="js/app.84d12e673c.js"></script>
+<script>
+(function () {
+    var modal = document.getElementById('checkoutModal');
+    var btn = document.getElementById('pricingCtaBtn');
+    if (!modal || !btn) return;
+    var planEl = document.getElementById('checkoutPlan');
+    var labels = { month: '1 месяц', quarter: '3 месяца', d14: '14 дней', d180: '180 дней' };
+    function open(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var tier = '';
+        try { tier = new URL(btn.href, location.href).searchParams.get('tier') || ''; } catch (err) {}
+        var name = labels[tier];
+        if (!name) {
+            var active = document.querySelector('#tierList [aria-selected="true"], #tierList .active, #tierList .tier-active');
+            name = active ? active.textContent.replace(/\s+/g, ' ').trim().slice(0, 60) : 'Roblox FTAP';
+        }
+        if (planEl) planEl.textContent = name || 'Roblox FTAP';
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+    }
+    function close() {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+    }
+    btn.addEventListener('click', open, true);
+    document.getElementById('checkoutClose').addEventListener('click', close);
+    document.getElementById('checkoutCancel').addEventListener('click', close);
+    modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+</body>
+</html>
